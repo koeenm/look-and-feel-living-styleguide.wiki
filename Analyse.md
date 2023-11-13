@@ -25,7 +25,7 @@ De tekst en knoppen staan voor een plaatje, dit plaatje zorgt dat je er nog extr
 
 ### Images
 
-We hebben plaatjes gebruikt ter inspiratie van bepaalde activiteiten en ititiatieven die De Hallen ter beschikking heeft. 
+We hebben plaatjes gebruikt ter inspiratie van bepaalde activiteiten en ititiatieven die De Hallen ter beschikking heeft. Bij deze plaatjes zit tekst boven op de afbeelding, wat er voor zorgt dat het nog wat duidelijker is wat er precies op het plaatje te zien is, en heb ik gebruik gemaakt van wat wit ruimte, om de 'look' beter te maken.
 
 ![plaatjes van de hallen](https://i.imgur.com/DPBXRZ3.png)
 
