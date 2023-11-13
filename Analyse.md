@@ -4,7 +4,7 @@ We hebben met zijn allen een Miro bord gemaakt en daar alle knoppen, elementen e
 
 Dit is een overzicht van het Miro bord, maar hier valt nog niet veel te zien. Ik zoom wat meer op de huisstijl van onze eigen website. Dus die van Ryan, Bibek en mij.
 
-De styleguide/huisstijl bestaat uit de typografie, kleuren, foto's, media, tabellen, knoppen, formulieren en bijvoorbeeld navigatie.
+De styleguide/huisstijl bestaat uit de typografie, kleuren, images, media, tabellen, knoppen, formulieren en bijvoorbeeld navigatie.
 
 Ik heb op de website gebruikt van roots, waardoor je heel simpel meerdere elementen tegelijkertijd kunt aanpassen:
 
@@ -18,4 +18,18 @@ Ik heb de roots de namen gegeven voor de plekken/elementen die daarvoor bestemd 
 
 We hebben het lettertype 'urw-din' geimplementeerd en verschillende groottes gebruikt bij 'belangrijkheid' van de tekst. 
 Zo is te zien dat de h1 groot is en de bijbehorende tekst en knop kleiner zijn.
+
 ![h1 p en knop](https://i.imgur.com/KJwYVm7.png)
+
+De tekst en knoppen staan voor een plaatje, dit plaatje zorgt dat je er nog extra van op de hoogte bent dat je op de juiste plek, De Hallen, bent.
+
+### Images
+
+We hebben plaatjes gebruikt ter inspiratie van bepaalde activiteiten en ititiatieven die De Hallen ter beschikking heeft. 
+
+![plaatjes van de hallen](https://i.imgur.com/DPBXRZ3.png)
+
+Maar hiernaast hebben we ook een logo in onze header staan en hebben we icoontjes in de footer staan, die er voor zorgen dat je makkelijker door de 'hulp' kunt navigeren.
+
+![icoontjes ](https://i.imgur.com/mnDkcgx.png)
+
